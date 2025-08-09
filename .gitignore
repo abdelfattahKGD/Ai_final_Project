@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+logs/
+plots/
+*.log
+.DS_Store
+env/
+myenv/
+venv/
+*.csv
+!data/.gitkeep
+!logs/.gitkeep
